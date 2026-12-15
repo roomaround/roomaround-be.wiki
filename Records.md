@@ -2,9 +2,13 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0002 · 파티 진행과 개인별 행동을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0002)
+
 - [ADR 0001 · 기능별 모듈을 하나의 서버로 배포한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#6](https://github.com/roomaround/roomaround-be/issues/6) · [명세 · 도메인 설계와 구현의 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/spec.md) · [설계 · 함께 테마를 고르는 과정의 도메인 설계와 논리 ERD](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/design.md) · [계획 · 도메인 경계와 논리 ERD 검토 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/plan.md)
 
 - [#4](https://github.com/roomaround/roomaround-be/issues/4) · [명세 · 개발 브랜치에서 작업 이력과 검증 근거 찾기](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/4/spec.md) · [계획 · 이슈에서 작업 계획과 검증 결과까지 연결하기](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/4/plan.md)
 

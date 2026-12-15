@@ -2,11 +2,15 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0003 · 소셜 로그인 검증과 서비스 세션을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0003)
+
 - [ADR 0002 · 파티 진행과 개인별 행동을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0002)
 
 - [ADR 0001 · 기능별 모듈을 하나의 서버로 배포한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#11](https://github.com/roomaround/roomaround-be/issues/11) · [명세 · 첫 업무 API와 소셜 로그인의 공통 계약](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/11/spec.md) · [설계 · 제공자 로그인부터 회원 권한을 얻기까지](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/11/design.md) · [계획 · API 공통 규격과 소셜 로그인 설계 진행 기록](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/11/plan.md)
 
 - [#6](https://github.com/roomaround/roomaround-be/issues/6) · [명세 · 도메인 설계와 구현의 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/spec.md) · [설계 · 함께 테마를 고르는 과정의 도메인 설계와 논리 ERD](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/design.md) · [계획 · 도메인 경계와 논리 ERD 검토 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/plan.md)
 

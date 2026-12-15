@@ -10,6 +10,8 @@
 
 ## 이슈별 명세·설계·계획
 
+- [#13](https://github.com/roomaround/roomaround-be/issues/13) · [명세 · 소셜 로그인과 가입 완료의 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/13/spec.md) · [계획 · 인증 API 구현과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/13/plan.md)
+
 - [#11](https://github.com/roomaround/roomaround-be/issues/11) · [명세 · 첫 업무 API와 소셜 로그인의 공통 계약](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/11/spec.md) · [설계 · 제공자 로그인부터 회원 권한을 얻기까지](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/11/design.md) · [계획 · API 공통 규격과 소셜 로그인 설계 진행 기록](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/11/plan.md)
 
 - [#6](https://github.com/roomaround/roomaround-be/issues/6) · [명세 · 도메인 설계와 구현의 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/spec.md) · [설계 · 함께 테마를 고르는 과정의 도메인 설계와 논리 ERD](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/design.md) · [계획 · 도메인 경계와 논리 ERD 검토 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/6/plan.md)

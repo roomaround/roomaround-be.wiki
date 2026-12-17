@@ -2,6 +2,8 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0004 · 투표 이력과 현재 예약을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0004)
+
 - [ADR 0003 · 소셜 로그인 검증과 서비스 세션을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0003)
 
 - [ADR 0002 · 파티 진행과 개인별 행동을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0002)
@@ -9,6 +11,8 @@
 - [ADR 0001 · 기능별 모듈을 하나의 서버로 배포한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#15](https://github.com/roomaround/roomaround-be/issues/15) · [명세 · MVP 정책과 기존 구현의 일치](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/15/spec.md) · [설계 · MVP 도메인과 결정 사항 대조](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/15/design.md) · [계획 · MVP 도메인 변경](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/15/plan.md)
 
 - [#13](https://github.com/roomaround/roomaround-be/issues/13) · [명세 · 소셜 로그인과 가입 완료의 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/13/spec.md) · [계획 · 인증 API 구현과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/13/plan.md)
 

@@ -12,6 +12,8 @@
 
 ## 이슈별 명세·설계·계획
 
+- [#17](https://github.com/roomaround/roomaround-be/issues/17) · [명세 · 앱 개발자가 먼저 사용할 모바일 API 명세](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/17/spec.md) · [계획 · 모바일 API 명세 전달](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/17/plan.md)
+
 - [#15](https://github.com/roomaround/roomaround-be/issues/15) · [명세 · MVP 정책과 기존 구현의 일치](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/15/spec.md) · [설계 · MVP 도메인과 결정 사항 대조](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/15/design.md) · [계획 · MVP 도메인 변경](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/15/plan.md)
 
 - [#13](https://github.com/roomaround/roomaround-be/issues/13) · [명세 · 소셜 로그인과 가입 완료의 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/13/spec.md) · [계획 · 인증 API 구현과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/13/plan.md)

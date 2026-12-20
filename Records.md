@@ -2,6 +2,8 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0006 · 개발 인증 요청은 단일 Caddy의 전달 주소만 사용한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0006)
+
 - [ADR 0004 · 투표 이력과 현재 예약을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0004)
 
 - [ADR 0003 · 소셜 로그인 검증과 서비스 세션을 분리한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0003)
@@ -11,6 +13,8 @@
 - [ADR 0001 · 기능별 모듈을 하나의 서버로 배포한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#25](https://github.com/roomaround/roomaround-be/issues/25) · [명세 · 프록시 뒤의 로그인 요청 IP와 인증 설정 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/25/spec.md) · [설계 · 프록시 뒤의 로그인 요청 IP와 인증 설정 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/25/design.md) · [계획 · 프록시 뒤의 로그인 요청 IP와 인증 설정 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/25/plan.md)
 
 - [#19](https://github.com/roomaround/roomaround-be/issues/19) · [명세 · 모바일 조회 통합과 화면 응답 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/19/spec.md) · [설계 · 모바일 응답의 경계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/19/design.md) · [계획 · 모바일 명세 개편과 전달](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/19/plan.md)
 

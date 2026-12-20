@@ -2,6 +2,8 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0008 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0008)
+
 - [ADR 0006 · 개발 인증 요청은 단일 Caddy의 전달 주소만 사용한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0006)
 
 - [ADR 0005 · API 서버는 검증한 실행 JAR로 만든 비루트 이미지를 사용한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0005)
@@ -15,6 +17,8 @@
 - [ADR 0001 · 기능별 모듈을 하나의 서버로 배포한다](https://github.com/roomaround/roomaround-be/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#26](https://github.com/roomaround/roomaround-be/issues/26) · [명세 · develop 병합 시 개발 서버 자동 배포와 이전 이미지 복구](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/spec.md) · [설계 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/design.md) · [계획 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/plan.md)
 
 - [#25](https://github.com/roomaround/roomaround-be/issues/25) · [명세 · 프록시 뒤의 로그인 요청 IP와 인증 설정 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/25/spec.md) · [설계 · 프록시 뒤의 로그인 요청 IP와 인증 설정 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/25/design.md) · [계획 · 프록시 뒤의 로그인 요청 IP와 인증 설정 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/25/plan.md)
 

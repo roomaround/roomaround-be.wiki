@@ -22,6 +22,8 @@
 
 - [#80](https://github.com/roomaround/roomaround-be/issues/80) · [명세 · 병렬 개발의 실행 조건과 충돌 방지](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/80/spec.md) · [계획 · 병렬 개발 규칙의 적용과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/80/plan.md)
 
+- [#62](https://github.com/roomaround/roomaround-be/issues/62) · [명세 · 출시 범위와 모바일 연동 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/spec.md) · [설계 · 모바일 화면과 출시 범위 대조표](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/design.md) · [계획 · 기획 범위 대조 진행과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/plan.md)
+
 - [#33](https://github.com/roomaround/roomaround-be/issues/33) · [명세 · 모바일 목록의 커서 검증과 공통 오류 응답 적용](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/spec.md) · [설계 · 목록 공통 처리의 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/design.md) · [계획 · 커서와 공통 오류 처리 구현](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/plan.md)
 
 - [#30](https://github.com/roomaround/roomaround-be/issues/30) · [명세 · Google과 카카오의 OIDC 설정 및 이메일 동의 상태 확인](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/30/spec.md) · [계획 · 소셜 인증 개발 환경 준비 상태 대조](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/30/plan.md)

@@ -28,6 +28,8 @@
 
 - [#30](https://github.com/roomaround/roomaround-be/issues/30) · [명세 · Google과 카카오의 OIDC 설정 및 이메일 동의 상태 확인](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/30/spec.md) · [계획 · 소셜 인증 개발 환경 준비 상태 대조](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/30/plan.md)
 
+- [#28](https://github.com/roomaround/roomaround-be/issues/28) · [명세 · 가입 화면의 약관 조회 명세](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/28/spec.md) · [계획 · 약관 조회 구현 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/28/plan.md)
+
 - [#27](https://github.com/roomaround/roomaround-be/issues/27) · [명세 · 모바일 OpenAPI 계약의 CI 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/27/spec.md) · [계획 · 모바일 OpenAPI와 실제 서버 계약 차이 검출](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/27/plan.md)
 
 - [#26](https://github.com/roomaround/roomaround-be/issues/26) · [명세 · develop 병합 시 개발 서버 자동 배포와 이전 이미지 복구](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/spec.md) · [설계 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/design.md) · [계획 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/plan.md)

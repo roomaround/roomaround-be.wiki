@@ -26,6 +26,8 @@
 
 - [#62](https://github.com/roomaround/roomaround-be/issues/62) · [명세 · 출시 범위와 모바일 연동 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/spec.md) · [설계 · 모바일 화면과 출시 범위 대조표](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/design.md) · [계획 · 기획 범위 대조 진행과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/plan.md)
 
+- [#39](https://github.com/roomaround/roomaround-be/issues/39) · [명세 · 파티 조건과 개인별 화면](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/39/spec.md) · [설계 · 파티 조건 저장과 화면 조회](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/39/design.md) · [계획 · 파티 서비스 구현](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/39/plan.md)
+
 - [#37](https://github.com/roomaround/roomaround-be/issues/37) · [명세 · 테마 탐색 조회 명세](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/37/spec.md) · [설계 · 테마 탐색 조회 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/37/design.md) · [계획 · 테마 탐색 작업 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/37/plan.md)
 
 - [#36](https://github.com/roomaround/roomaround-be/issues/36) · [명세 · 내 취향 조회와 전체 교체](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/36/spec.md) · [계획 · 선택 취향 서비스와 모바일 연동](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/36/plan.md)

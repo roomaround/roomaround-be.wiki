@@ -26,6 +26,8 @@
 
 - [#62](https://github.com/roomaround/roomaround-be/issues/62) · [명세 · 출시 범위와 모바일 연동 인수 조건](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/spec.md) · [설계 · 모바일 화면과 출시 범위 대조표](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/design.md) · [계획 · 기획 범위 대조 진행과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/62/plan.md)
 
+- [#35](https://github.com/roomaround/roomaround-be/issues/35) · [명세 · 프로필 편집과 공개 조회](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/35/spec.md) · [설계 · 프로필 저장과 공개 범위](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/35/design.md) · [계획 · 프로필 구현과 계약 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/35/plan.md)
+
 - [#34](https://github.com/roomaround/roomaround-be/issues/34) · [명세 · 지역과 지점, 테마 기준 데이터 적재 및 갱신 절차](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/34/spec.md) · [설계 · 기준 데이터 적재 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/34/design.md) · [계획 · 기준 데이터 적재 구현 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/34/plan.md)
 
 - [#33](https://github.com/roomaround/roomaround-be/issues/33) · [명세 · 모바일 목록의 커서 검증과 공통 오류 응답 적용](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/spec.md) · [설계 · 목록 공통 처리의 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/design.md) · [계획 · 커서와 공통 오류 처리 구현](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/plan.md)

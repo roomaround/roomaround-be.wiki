@@ -22,6 +22,8 @@
 
 - [#80](https://github.com/roomaround/roomaround-be/issues/80) · [명세 · 병렬 개발의 실행 조건과 충돌 방지](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/80/spec.md) · [계획 · 병렬 개발 규칙의 적용과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/80/plan.md)
 
+- [#33](https://github.com/roomaround/roomaround-be/issues/33) · [명세 · 모바일 목록의 커서 검증과 공통 오류 응답 적용](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/spec.md) · [설계 · 목록 공통 처리의 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/design.md) · [계획 · 커서와 공통 오류 처리 구현](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/33/plan.md)
+
 - [#27](https://github.com/roomaround/roomaround-be/issues/27) · [명세 · 모바일 OpenAPI 계약의 CI 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/27/spec.md) · [계획 · 모바일 OpenAPI와 실제 서버 계약 차이 검출](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/27/plan.md)
 
 - [#26](https://github.com/roomaround/roomaround-be/issues/26) · [명세 · develop 병합 시 개발 서버 자동 배포와 이전 이미지 복구](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/spec.md) · [설계 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/design.md) · [계획 · 개발 배포는 검증한 이미지와 DB 버전을 함께 확인한다](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/26/plan.md)

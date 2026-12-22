@@ -20,6 +20,8 @@
 
 ## 이슈별 명세·설계·계획
 
+- [#100](https://github.com/roomaround/roomaround-be/issues/100) · [명세 · 개발 워크플로와 자동 이행](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/100/spec.md) · [설계 · 개발 이행과 배포 전환 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/100/design.md) · [계획 · 개발 워크플로 개선 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/100/plan.md)
+
 - [#94](https://github.com/roomaround/roomaround-be/issues/94) · [명세 · 공유 개발 DB V6 이행과 배포 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/94/spec.md) · [계획 · V6 공유 개발 DB 전환 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/94/plan.md)
 
 - [#80](https://github.com/roomaround/roomaround-be/issues/80) · [명세 · 병렬 개발의 실행 조건과 충돌 방지](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/80/spec.md) · [계획 · 병렬 개발 규칙의 적용과 검증](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/80/plan.md)

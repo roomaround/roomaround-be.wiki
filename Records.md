@@ -32,6 +32,8 @@
 
 - [#45](https://github.com/roomaround/roomaround-be/issues/45) · [명세 · 파티 추천과 재추천, 회차 이력 및 후보 확정 명세](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/45/spec.md) · [계획 · 파티 추천과 재추천, 회차 이력 및 후보 확정 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/45/plan.md)
 
+- [#42](https://github.com/roomaround/roomaround-be/issues/42) · [설계 · 회원 차단과 해제 및 양방향 조회 경계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/42/design.md)
+
 - [#39](https://github.com/roomaround/roomaround-be/issues/39) · [명세 · 파티 조건과 개인별 화면](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/39/spec.md) · [설계 · 파티 조건 저장과 화면 조회](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/39/design.md) · [계획 · 파티 서비스 구현](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/39/plan.md)
 
 - [#37](https://github.com/roomaround/roomaround-be/issues/37) · [명세 · 테마 탐색 조회 명세](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/37/spec.md) · [설계 · 테마 탐색 조회 설계](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/37/design.md) · [계획 · 테마 탐색 작업 계획](https://github.com/roomaround/roomaround-be/blob/develop/docs/tasks/37/plan.md)
